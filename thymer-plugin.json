@@ -1,0 +1,15 @@
+{
+	"id": "akaready.sidebar-tweaks",
+	"name": "Sidebar Tweaks",
+	"author": "@akaready",
+	"version": "1.13.2",
+	"type": "global",
+	"description": "Sidebar visibility, behavior, and layout options for Thymer's collections sidebar.",
+	"homepage": "https://github.com/akaready/thymer-sidebar-tweaks",
+	"screenshot": "sidebar-tweaks.png",
+	"files": {
+		"config": "plugin.json",
+		"js": "plugin.js",
+		"css": "plugin.css"
+	}
+}
